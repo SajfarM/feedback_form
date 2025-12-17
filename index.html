@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Feedback From</h2>
+
+        <form id="feedbackForm">
+
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <div class="error" id="nameError"></div>
+
+            <label for="email">Email</label>
+            <input type="email" id="email">
+            <div class="error" id="emailError"></div>
+
+            <label for="rating">Rating</label>
+            <select name="" id="rating">
+                <option value="">Select one rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            <div class="error" id="ratingError"></div>
+
+            <label for="message">Message</label>
+            <textarea name="" id="message"></textarea>
+            <div class="error" id="messageError"></div>
+
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+    
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
